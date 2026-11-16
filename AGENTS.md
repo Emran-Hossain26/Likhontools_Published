@@ -1,0 +1,2 @@
+- Keep theme selection in a shared header control, applying semantic CSS tokens through the root dark class and remembering the browser preference locally; this keeps every tool consistent without storing personal data remotely.
+- Keep the tool directory homepage at / and the existing text editor at /bangla-typing; separate routes keep the brand home link and tool navigation unambiguous.

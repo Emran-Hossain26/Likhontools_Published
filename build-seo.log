@@ -1,0 +1,165 @@
+real-time non-blocking time  (microseconds, -R) unlimited
+core file size              (blocks, -c) 0
+data seg size               (kbytes, -d) unlimited
+scheduling priority                 (-e) unlimited
+file size                   (blocks, -f) unlimited
+pending signals                     (-i) unlimited
+max locked memory           (kbytes, -l) unlimited
+max memory size             (kbytes, -m) 4194304
+open files                          (-n) 1073741816
+pipe size                (512 bytes, -p) 8
+POSIX message queues         (bytes, -q) unlimited
+real-time priority                  (-r) unlimited
+stack size                  (kbytes, -s) 8192
+cpu time                   (seconds, -t) unlimited
+max user processes                  (-u) unlimited
+virtual memory              (kbytes, -v) 4194304
+file locks                          (-x) unlimited
+The plugin "vite-tsconfig-paths" is detected. Vite now supports tsconfig paths resolution natively via the resolve.tsconfigPaths option. You can remove the plugin and set resolve.tsconfigPaths: true in your Vite config instead.
+vite v8.1.5 building client environment for production...
+[2Ktransforming...✓ 1989 modules transformed.
+rendering chunks...
+computing gzip size...
+.output/public/assets/styles-BbB_Rh0X.css          114.69 kB │ gzip:  20.89 kB
+.output/public/assets/mail-B1HyP1m3.js               0.20 kB │ gzip:   0.19 kB
+.output/public/assets/calc-BcmAtAKB.js               0.91 kB │ gzip:   0.46 kB
+.output/public/assets/youtube-CqXz9AZq.js            1.11 kB │ gzip:   0.57 kB
+.output/public/assets/preload-helper-Czpn1I53.js     1.19 kB │ gzip:   0.67 kB
+.output/public/assets/i18n-D0b8B0rl.js               1.46 kB │ gzip:   0.82 kB
+.output/public/assets/avro-BSn_Znr6.js               1.57 kB │ gzip:   0.86 kB
+.output/public/assets/AdSlot-CPOPoNeZ.js             1.98 kB │ gzip:   1.03 kB
+.output/public/assets/age-calculator-B4yWkCM1.js     2.51 kB │ gzip:   0.99 kB
+.output/public/assets/cgpa-calculator-BAKbAXa-.js    2.71 kB │ gzip:   1.09 kB
+.output/public/assets/image-resizer-B05i8HEf.js      4.00 kB │ gzip:   1.61 kB
+.output/public/assets/converter-W2lLZu6R.js          4.08 kB │ gzip:   1.79 kB
+.output/public/assets/advertise-DbkYZhx3.js          4.09 kB │ gzip:   1.79 kB
+.output/public/assets/about-DnNW-VjR.js              4.15 kB │ gzip:   1.36 kB
+.output/public/assets/passport-photo-CWsyAFhC.js     4.28 kB │ gzip:   1.77 kB
+.output/public/assets/SiteHeader-DjoOJ3Iu.js         5.88 kB │ gzip:   2.64 kB
+.output/public/assets/bangla-typing-NP58MIze.js      6.42 kB │ gzip:   2.31 kB
+.output/public/assets/privacy-BHVYG1hl.js            7.93 kB │ gzip:   2.15 kB
+.output/public/assets/_slug-BoZ8fn94.js              8.00 kB │ gzip:   3.31 kB
+.output/public/assets/contact-DoSJRgXf.js            8.30 kB │ gzip:   3.02 kB
+.output/public/assets/data-BXaoAdmZ.js              11.46 kB │ gzip:   3.61 kB
+.output/public/assets/link-D9KumGs3.js              20.15 kB │ gzip:   8.08 kB
+.output/public/assets/routes-Cwdkd31r.js            24.49 kB │ gzip:   7.54 kB
+.output/public/assets/registry-DPFlMN5i.js          39.26 kB │ gzip:  13.35 kB
+.output/public/assets/_slug-Cl4TfoRv.js             65.75 kB │ gzip:  14.44 kB
+.output/public/assets/admin-DoalkViT.js             98.71 kB │ gzip:  26.26 kB
+.output/public/assets/supabase-BRaTtbQm.js         215.41 kB │ gzip:  55.48 kB
+.output/public/assets/index-BWZfogrf.js            356.67 kB │ gzip: 112.86 kB
+
+[33m[PLUGIN_TIMINGS] [0mYour build spent significant time in plugins. Here is a breakdown:
+  - vite-tsconfig-paths (69%)
+  - tanstack-start-core:import-protection-transform-cache (21%)
+  - tanstack-start-core:import-protection (9%)
+See https://rolldown.rs/reference/InputOptions.checks#plugintimings for more details.
+
+✓ built in 3.24s
+vite v8.1.5 building ssr environment for production...
+[2Ktransforming...✓ 107 modules transformed.
+rendering chunks...
+computing gzip size...
+node_modules/.nitro/vite/services/ssr/assets/styles-BbB_Rh0X.css                     114.69 kB │ gzip: 20.89 kB
+node_modules/.nitro/vite/services/ssr/assets/data-B_MDfG-0.js                          0.08 kB │ gzip:  0.08 kB
+node_modules/.nitro/vite/services/ssr/assets/empty-plugin-adapters-CD9onEw-.js         0.26 kB │ gzip:  0.18 kB
+node_modules/.nitro/vite/services/ssr/assets/i18n-DF4E1JLO.js                          0.61 kB │ gzip:  0.34 kB
+node_modules/.nitro/vite/services/ssr/assets/supabase-BMdXnTGv.js                      1.34 kB │ gzip:  0.46 kB
+node_modules/.nitro/vite/services/ssr/assets/calc-D_kEswdL.js                          1.43 kB │ gzip:  0.62 kB
+node_modules/.nitro/vite/services/ssr/assets/start-Cz023IIm.js                         1.61 kB │ gzip:  0.74 kB
+node_modules/.nitro/vite/services/ssr/assets/avro-ByveB-Io.js                          2.52 kB │ gzip:  1.06 kB
+node_modules/.nitro/vite/services/ssr/assets/createCsrfMiddleware-D6q76P-V.js          3.27 kB │ gzip:  1.04 kB
+node_modules/.nitro/vite/services/ssr/assets/_tanstack-start-manifest_v-l07UBOTY.js    3.38 kB │ gzip:  0.87 kB
+node_modules/.nitro/vite/services/ssr/assets/AdSlot-DYMHpIUS.js                        3.48 kB │ gzip:  1.49 kB
+node_modules/.nitro/vite/services/ssr/assets/age-calculator-CxP6-3P1.js                3.71 kB │ gzip:  1.23 kB
+node_modules/.nitro/vite/services/ssr/assets/cgpa-calculator-LA7UEd7N.js               4.23 kB │ gzip:  1.41 kB
+node_modules/.nitro/vite/services/ssr/index.js                                         4.61 kB │ gzip:  1.92 kB
+node_modules/.nitro/vite/services/ssr/assets/about-CpwO6kIx.js                         4.87 kB │ gzip:  1.50 kB
+node_modules/.nitro/vite/services/ssr/assets/advertise-Ca8UFOK9.js                     5.34 kB │ gzip:  1.91 kB
+node_modules/.nitro/vite/services/ssr/assets/converter-nWUetaqd.js                     5.73 kB │ gzip:  2.17 kB
+node_modules/.nitro/vite/services/ssr/assets/image-resizer-BAgvSytI.js                 6.11 kB │ gzip:  2.01 kB
+node_modules/.nitro/vite/services/ssr/assets/passport-photo-CBzLBqbu.js                6.35 kB │ gzip:  2.19 kB
+node_modules/.nitro/vite/services/ssr/assets/SiteHeader-Ducz1ccg.js                    7.67 kB │ gzip:  2.69 kB
+node_modules/.nitro/vite/services/ssr/assets/privacy-L_PcckwJ.js                       9.12 kB │ gzip:  2.32 kB
+node_modules/.nitro/vite/services/ssr/assets/bangla-typing-Chlr1AcD.js                 9.82 kB │ gzip:  2.79 kB
+node_modules/.nitro/vite/services/ssr/assets/contact-bhM_Y4dN.js                      10.83 kB │ gzip:  3.09 kB
+node_modules/.nitro/vite/services/ssr/assets/registry-1x1AMsxl.js                     11.00 kB │ gzip:  3.71 kB
+node_modules/.nitro/vite/services/ssr/assets/_slug-BArWGOw-.js                        12.78 kB │ gzip:  4.30 kB
+node_modules/.nitro/vite/services/ssr/assets/router-D6i4fX0e.js                       25.83 kB │ gzip:  7.10 kB
+node_modules/.nitro/vite/services/ssr/assets/routes-C0c_ros-.js                       28.57 kB │ gzip:  6.74 kB
+node_modules/.nitro/vite/services/ssr/assets/server-OnHpUYWR.js                       67.10 kB │ gzip: 17.00 kB
+node_modules/.nitro/vite/services/ssr/assets/_slug-DP9GVOhe.js                        67.30 kB │ gzip: 13.83 kB
+node_modules/.nitro/vite/services/ssr/assets/admin-5CH1emez.js                       166.03 kB │ gzip: 37.66 kB
+
+[33m[INEFFECTIVE_DYNAMIC_IMPORT] [0msrc/admin/data.ts is dynamically imported by src/admin/AdminPanel.tsx but also statically imported by src/admin/AdminPanel.tsx, src/admin/panels/panels-content.tsx, src/admin/panels/panels-core.tsx, src/admin/panels/panels-system.tsx, dynamic import will not move module into another chunk.
+
+✓ built in 1.38s
+
+[nitro] ◐ Building [Nitro] (preset: node-server, compatibility: 2026-11-16)
+[nitro] ✔ Generated public .output/public
+vite v8.1.5 building nitro environment for production...
+[2Ktransforming...✓ 2024 modules transformed.
+ℹ Tracing dependencies:
+- tslib (2.8.1)
+✔ Traced 1 dependencies (4 files) in 74ms.
+ℹ Ensure your production environment matches the builder OS and architecture (linux-x64) to avoid native module issues.
+rendering chunks...
+computing gzip size...
+.output/server/_ssr/data-B_MDfG-0.mjs                          0.08 kB │ gzip:   0.08 kB
+.output/server/_ssr/empty-plugin-adapters-CD9onEw-.mjs         0.26 kB │ gzip:   0.19 kB
+.output/server/_chunks/ssr-renderer.mjs                        0.67 kB │ gzip:   0.39 kB
+.output/server/_ssr/i18n-DF4E1JLO.mjs                          0.88 kB │ gzip:   0.49 kB
+.output/server/_runtime.mjs                                    1.31 kB │ gzip:   0.65 kB
+.output/server/_ssr/supabase-BMdXnTGv.mjs                      1.44 kB │ gzip:   0.53 kB
+.output/server/_ssr/calc-D_kEswdL.mjs                          1.51 kB │ gzip:   0.69 kB
+.output/server/_ssr/start-Cz023IIm.mjs                         1.57 kB │ gzip:   0.73 kB
+.output/server/_libs/ufo.mjs                                   2.21 kB │ gzip:   0.72 kB
+.output/server/_ssr/avro-ByveB-Io.mjs                          2.60 kB │ gzip:   1.12 kB
+.output/server/_libs/react+tanstack__react-query.mjs           3.07 kB │ gzip:   1.27 kB
+.output/server/_ssr/createCsrfMiddleware-D6q76P-V.mjs          3.14 kB │ gzip:   1.04 kB
+.output/server/_libs/class-variance-authority+clsx.mjs         3.24 kB │ gzip:   1.27 kB
+.output/server/_tanstack-start-manifest_v-l07UBOTY.mjs         3.47 kB │ gzip:   0.93 kB
+.output/server/_ssr/AdSlot-DYMHpIUS.mjs                        4.02 kB │ gzip:   1.65 kB
+.output/server/_ssr/ssr.mjs                                    4.59 kB │ gzip:   1.95 kB
+.output/server/_ssr/age-calculator-CxP6-3P1.mjs                4.74 kB │ gzip:   1.39 kB
+.output/server/_ssr/cgpa-calculator-LA7UEd7N.mjs               5.26 kB │ gzip:   1.57 kB
+.output/server/_ssr/about-CpwO6kIx.mjs                         5.52 kB │ gzip:   1.62 kB
+.output/server/_ssr/advertise-Ca8UFOK9.mjs                     6.24 kB │ gzip:   2.09 kB
+.output/server/_libs/radix-ui__react-slot.mjs                  6.26 kB │ gzip:   1.96 kB
+.output/server/_ssr/converter-nWUetaqd.mjs                     6.36 kB │ gzip:   2.32 kB
+.output/server/_ssr/passport-photo-CBzLBqbu.mjs                7.53 kB │ gzip:   2.36 kB
+.output/server/_ssr/image-resizer-BAgvSytI.mjs                 7.60 kB │ gzip:   2.19 kB
+.output/server/_ssr/SiteHeader-Ducz1ccg.mjs                    8.81 kB │ gzip:   2.87 kB
+.output/server/_ssr/privacy-L_PcckwJ.mjs                      10.01 kB │ gzip:   2.44 kB
+.output/server/_ssr/registry-1x1AMsxl.mjs                     11.21 kB │ gzip:   3.83 kB
+.output/server/_ssr/bangla-typing-Chlr1AcD.mjs                11.54 kB │ gzip:   2.96 kB
+.output/server/_ssr/contact-bhM_Y4dN.mjs                      12.31 kB │ gzip:   3.26 kB
+.output/server/_libs/tanstack__history.mjs                    12.54 kB │ gzip:   3.73 kB
+.output/server/_libs/supabase__functions-js.mjs               12.62 kB │ gzip:   3.48 kB
+.output/server/_slug-BArWGOw-.mjs                             13.32 kB │ gzip:   4.42 kB
+.output/server/_libs/@radix-ui/react-compose-refs+[...].mjs   17.72 kB │ gzip:   4.86 kB
+.output/server/_libs/lucide-react.mjs                         24.55 kB │ gzip:   5.12 kB
+.output/server/_ssr/router-D6i4fX0e.mjs                       27.25 kB │ gzip:   7.20 kB
+.output/server/_libs/h3+rou3+srvx.mjs                         27.56 kB │ gzip:   7.22 kB
+.output/server/index.mjs                                      27.64 kB │ gzip:   7.37 kB
+.output/server/_libs/@tanstack/router-core+[...].mjs          30.17 kB │ gzip:   8.02 kB
+.output/server/_ssr/routes-C0c_ros-.mjs                       33.74 kB │ gzip:   7.03 kB
+.output/server/_libs/supabase__supabase-js.mjs                37.93 kB │ gzip:  11.19 kB
+.output/server/_libs/h3-v2+rou3+srvx.mjs                      41.95 kB │ gzip:  11.29 kB
+.output/server/_libs/supabase__phoenix.mjs                    50.58 kB │ gzip:  12.79 kB
+.output/server/_ssr/server-OnHpUYWR.mjs                       64.73 kB │ gzip:  16.81 kB
+.output/server/_slug-DP9GVOhe.mjs                             67.33 kB │ gzip:  13.89 kB
+.output/server/_libs/supabase__realtime-js.mjs                82.22 kB │ gzip:  20.93 kB
+.output/server/_libs/tailwind-merge.mjs                       88.96 kB │ gzip:  15.74 kB
+.output/server/_libs/supabase__postgrest-js.mjs              110.50 kB │ gzip:  23.23 kB
+.output/server/_libs/tanstack__query-core.mjs                113.78 kB │ gzip:  26.73 kB
+.output/server/_libs/@supabase/storage-js+[...].mjs          127.55 kB │ gzip:  23.94 kB
+.output/server/_ssr/admin-5CH1emez.mjs                       184.87 kB │ gzip:  38.30 kB
+.output/server/_libs/supabase__auth-js.mjs                   320.04 kB │ gzip:  64.82 kB
+.output/server/_libs/@tanstack/react-router+[...].mjs        802.35 kB │ gzip: 168.30 kB
+
+✓ built in 1.39s
+ℹ Generated .output/nitro.json
+
+[nitro] ✔ You can preview this build using npx vite preview
+EXIT=0
