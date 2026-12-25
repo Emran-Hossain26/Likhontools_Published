@@ -76,4 +76,7 @@ Never commit real values. Set these in `.env` locally and in the cPanel Node.js 
 
 ## License
 
-All rights reserved © লিখন টুলস. Add a license here if you want to open-source the project.
+All rights reserved © লিখন টুলস. The original source and published build
+archive are proprietary and are not licensed for reuse or redistribution; see
+[LICENSE](LICENSE). Third-party software and assets retain their respective
+licenses.
